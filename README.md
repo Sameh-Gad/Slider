@@ -8,6 +8,8 @@ This is a course-based learning project built by following HTML and CSS lessons 
 
 The project follows the course material and was completed as part of my practical learning journey. It helped me practice HTML structure, CSS styling, responsive layouts, and frontend fundamentals.
 
+The design is based on the course instructor's project, and I modified it myself. The original design is not mine.
+
 This repository is presented as a learning exercise, not as an original design project.
 
 ### What I practiced
