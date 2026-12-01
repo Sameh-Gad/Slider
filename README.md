@@ -2,6 +2,17 @@
 
 A small image slider built with vanilla JavaScript: previous and next buttons, numbered dots and a slide counter.
 
+## Project Background
+
+This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
+
+### What I practiced
+
+- DOM manipulation and event handling in vanilla JavaScript
+- Previous, next and dot controls with a slide counter
+- Disabling the buttons at the first and last slide
+- A CSS fade transition between images
+
 ## Features
 
 - Previous and Next buttons that disable at the first and last slide
