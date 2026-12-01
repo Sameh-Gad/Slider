@@ -4,13 +4,7 @@ A small image slider built with vanilla JavaScript: previous and next buttons, n
 
 ## Project Background
 
-This is a course-based learning project built by following HTML and CSS lessons from Elzero Web School.
-
-The project follows the course material and was completed as part of my practical learning journey. It helped me practice HTML structure, CSS styling, responsive layouts, and frontend fundamentals.
-
-The design is based on the course instructor's project, and I modified it myself. The original design is not mine.
-
-This repository is presented as a learning exercise, not as an original design project.
+This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design and styling. This repository is presented as a course-based adaptation, not as an original project.
 
 ### What I practiced
 
