@@ -31,4 +31,25 @@ updateUI();
 }
 
 
+nextBtn.addEventListener('click', () => {
+  if (current < total - 1) {
+    current++;
+    updateUI();
+  }
+});
+
+prevBtn.addEventListener('click', () => {
+  if (current > 0) {
+    current--;
+    updateUI();
+  }
+});
+
+dotsContainer.addEventListener('click', (e) => {
+  const dot = e.target.closest('li');
+  if (!dot) return;
+  current = Number(dot.dataset.index);
+  updateUI();
+});
+
 init();
